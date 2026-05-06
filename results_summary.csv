@@ -1,0 +1,6 @@
+Model,Accuracy,F1_macro,F1_weighted,CV_F1_mean,CV_F1_std
+Logistic Regression (TF-IDF),0.6361,0.632,0.6363,0.6218,0.0037
+LinearSVC (TF-IDF),0.6098,0.606,0.6095,0.5967,0.0026
+Random Forest (TF-IDF),0.5357,0.4567,0.5101,0.4575,0.0015
+Logistic Regression (TF-IDF + Metadata),0.6321,0.6143,0.6303,0.6158,0.0232
+LinearSVC (TF-IDF + Metadata),0.6282,0.6285,0.6282,0.6227,0.0031
